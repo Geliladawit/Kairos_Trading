@@ -1,0 +1,30 @@
+[
+  {
+    "atMs": 1700000000100,
+    "command": {
+      "type": "SUBMIT_BUY",
+      "intentId": "intent-1",
+      "orderId": "ord-1",
+      "contractId": "KC-MAIN",
+      "side": "BUY",
+      "qty": 6,
+      "limitPriceCents": 80,
+      "mode": "LIVE",
+      "issuedAtMs": 1700000000100
+    }
+  },
+  {
+    "atMs": 1700000000200,
+    "command": {
+      "type": "SUBMIT_SELL",
+      "intentId": "intent-2",
+      "orderId": "ord-2",
+      "contractId": "KC-MAIN",
+      "side": "SELL",
+      "qty": 3,
+      "limitPriceCents": 76,
+      "mode": "LIVE",
+      "issuedAtMs": 1700000000200
+    }
+  }
+]

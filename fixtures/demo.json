@@ -1,0 +1,145 @@
+{
+  "description": "Full story: arm -> cross -> buy -> partial fill -> stop trigger -> latched exit -> pause.",
+  "mode": "LIVE",
+  "cashCents": 50000,
+  "D_cents": 50000,
+  "E0_cents": 50000,
+  "liquidationCents": 0,
+  "startMs": 1700000000000,
+  "scripts": {
+    "ord-1": [
+      {
+        "kind": "FILL",
+        "qty": 3,
+        "priceCents": 79
+      },
+      {
+        "kind": "OUTCOME",
+        "status": "TERMINAL",
+        "outcome": "PARTIAL"
+      }
+    ],
+    "ord-2": [
+      {
+        "kind": "FILL",
+        "qty": 3,
+        "priceCents": 76
+      },
+      {
+        "kind": "OUTCOME",
+        "status": "TERMINAL",
+        "outcome": "FILLED"
+      }
+    ]
+  },
+  "events": [
+    {
+      "kind": "MARK",
+      "liquidationValueCents": 0,
+      "receivedAtMs": 1700000000000
+    },
+    {
+      "kind": "TRADE",
+      "id": "demo-t1",
+      "ticker": "KC-MAIN",
+      "gameId": "game-1",
+      "seq": 1,
+      "executedAtMs": 1700000000000,
+      "receivedAtMs": 1700000000000,
+      "priceCents": 79
+    },
+    {
+      "kind": "BOOK",
+      "id": "demo-b1",
+      "ticker": "KC-MAIN",
+      "seq": 1,
+      "executedAtMs": 1700000000000,
+      "receivedAtMs": 1700000000000,
+      "yesBids": [
+        {
+          "priceCents": 79,
+          "qty": 10
+        },
+        {
+          "priceCents": 78,
+          "qty": 10
+        }
+      ],
+      "noBids": [
+        {
+          "priceCents": 20,
+          "qty": 10
+        },
+        {
+          "priceCents": 21,
+          "qty": 10
+        }
+      ]
+    },
+    {
+      "kind": "TRADE",
+      "id": "demo-t2",
+      "ticker": "KC-MAIN",
+      "gameId": "game-1",
+      "seq": 2,
+      "executedAtMs": 1700000000100,
+      "receivedAtMs": 1700000000100,
+      "priceCents": 80
+    },
+    {
+      "kind": "BOOK",
+      "id": "demo-b2",
+      "ticker": "KC-MAIN",
+      "seq": 2,
+      "executedAtMs": 1700000000200,
+      "receivedAtMs": 1700000000200,
+      "yesBids": [
+        {
+          "priceCents": 78,
+          "qty": 10
+        }
+      ],
+      "noBids": [
+        {
+          "priceCents": 30,
+          "qty": 10
+        }
+      ]
+    },
+    {
+      "kind": "MARK",
+      "liquidationValueCents": 228,
+      "receivedAtMs": 1700000005000
+    },
+    {
+      "kind": "BOOK",
+      "id": "demo-b3",
+      "ticker": "KC-MAIN",
+      "seq": 3,
+      "executedAtMs": 17000000010000,
+      "receivedAtMs": 17000000010000,
+      "yesBids": [
+        {
+          "priceCents": 70,
+          "qty": 10
+        }
+      ],
+      "noBids": [
+        {
+          "priceCents": 30,
+          "qty": 10
+        }
+      ]
+    },
+    {
+      "kind": "MARK",
+      "liquidationValueCents": 0,
+      "receivedAtMs": 17000000010001
+    },
+    {
+      "kind": "OPERATOR_ACTION",
+      "action": "PAUSE",
+      "receivedAtMs": 17000000010002
+    }
+  ]
+}

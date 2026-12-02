@@ -1,0 +1,156 @@
+{
+  "mode": "EXIT_ONLY",
+  "recoveryPending": false,
+  "riskHalted": false,
+  "riskHaltReason": null,
+  "cashCents": 49985,
+  "reservedCashCents": 0,
+  "freeCashCents": 49985,
+  "liquidationValueCents": 0,
+  "dailyLossCents": 15,
+  "lossHaltThresholdCents": 2500,
+  "D_cents": 50000,
+  "E0_cents": 50000,
+  "maxBuyDebitCents": 500,
+  "filledBuysToday": 1,
+  "filledBuysLimit": 100,
+  "pendingEntrySlots": 0,
+  "activeContractSlots": 0,
+  "contractSlotLimit": 20,
+  "grossBuyDebitsTodayCents": 240,
+  "totalExposureCents": 0,
+  "totalExposureCapCents": 10000,
+  "entryBlockReasons": [
+    "MODE_EXIT_ONLY"
+  ],
+  "contracts": [
+    {
+      "ticker": "KC-MAIN",
+      "gameId": "game-1",
+      "phase": "COOLDOWN",
+      "armedLowPriceCents": null,
+      "cooldownUntilMs": 1700000060200,
+      "skipReason": null,
+      "lastTradePriceCents": 80,
+      "exit": "CLOSED",
+      "qty": 0,
+      "stopReferenceCents": null
+    }
+  ],
+  "positions": [],
+  "auditTail": [
+    {
+      "atMs": 1700000000000,
+      "kind": "MARK",
+      "detail": {
+        "L": 0,
+        "F": 0
+      }
+    },
+    {
+      "atMs": 1700000000000,
+      "kind": "SIGNAL_ARMED",
+      "detail": {
+        "ticker": "KC-MAIN",
+        "expiresAtMs": 1700000060000
+      }
+    },
+    {
+      "atMs": 1700000000100,
+      "kind": "ENTRY_SUBMIT",
+      "detail": {
+        "ticker": "KC-MAIN",
+        "orderId": "ord-1",
+        "qty": 6,
+        "maxDebitCents": 486
+      }
+    },
+    {
+      "atMs": 1700000000100,
+      "kind": "BUY_COUNTED",
+      "detail": {
+        "orderId": "ord-1",
+        "day": "2023-11-14"
+      }
+    },
+    {
+      "atMs": 1700000000100,
+      "kind": "BUY_FILL",
+      "detail": {
+        "orderId": "ord-1",
+        "ticker": "KC-MAIN",
+        "qty": 3,
+        "debitCents": 240
+      }
+    },
+    {
+      "atMs": 1700000000100,
+      "kind": "BUY_OUTCOME",
+      "detail": {
+        "orderId": "ord-1",
+        "outcome": "PARTIAL",
+        "filledQty": 3
+      }
+    },
+    {
+      "atMs": 1700000000200,
+      "kind": "EXIT_SUBMIT",
+      "detail": {
+        "ticker": "KC-MAIN",
+        "orderId": "ord-2",
+        "qty": 3,
+        "limit": 76
+      }
+    },
+    {
+      "atMs": 1700000000200,
+      "kind": "SELL_FILL",
+      "detail": {
+        "orderId": "ord-2",
+        "ticker": "KC-MAIN",
+        "qty": 3,
+        "priceCents": 76
+      }
+    },
+    {
+      "atMs": 1700000000200,
+      "kind": "POSITION_CLOSED",
+      "detail": {
+        "ticker": "KC-MAIN"
+      }
+    },
+    {
+      "atMs": 1700000000200,
+      "kind": "SELL_OUTCOME",
+      "detail": {
+        "orderId": "ord-2",
+        "outcome": "FILLED",
+        "filledQty": 3
+      }
+    },
+    {
+      "atMs": 1700000005000,
+      "kind": "MARK",
+      "detail": {
+        "L": 228,
+        "F": 0
+      }
+    },
+    {
+      "atMs": 17000000010001,
+      "kind": "MARK",
+      "detail": {
+        "L": 0,
+        "F": 0
+      }
+    },
+    {
+      "atMs": 17000000010002,
+      "kind": "OPERATOR_ACTION",
+      "detail": {
+        "action": "PAUSE",
+        "note": "LIVE->EXIT_ONLY"
+      }
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{"atMs":1700000000000,"event":"MARK L=0","detail":{"raw":{"kind":"MARK","liquidationValueCents":0,"receivedAtMs":1700000000000}}}
+{"atMs":1700000000000,"event":"TRADE KC-MAIN 79c","detail":{"raw":{"kind":"TRADE","id":"demo-t1","ticker":"KC-MAIN","gameId":"game-1","seq":1,"executedAtMs":1700000000000,"receivedAtMs":1700000000000,"priceCents":79}}}
+{"atMs":1700000000000,"event":"BOOK KC-MAIN","detail":{"raw":{"kind":"BOOK","id":"demo-b1","ticker":"KC-MAIN","seq":1,"executedAtMs":1700000000000,"receivedAtMs":1700000000000,"yesBids":[{"priceCents":79,"qty":10},{"priceCents":78,"qty":10}],"noBids":[{"priceCents":20,"qty":10},{"priceCents":21,"qty":10}]}}}
+{"atMs":1700000000100,"event":"TRADE KC-MAIN 80c","detail":{"raw":{"kind":"TRADE","id":"demo-t2","ticker":"KC-MAIN","gameId":"game-1","seq":2,"executedAtMs":1700000000100,"receivedAtMs":1700000000100,"priceCents":80}}}
+{"atMs":1700000000100,"event":"CMD SUBMIT_BUY KC-MAIN","detail":{"command":{"type":"SUBMIT_BUY","intentId":"intent-1","orderId":"ord-1","contractId":"KC-MAIN","side":"BUY","qty":6,"limitPriceCents":80,"mode":"LIVE","issuedAtMs":1700000000100}}}
+{"atMs":1700000000100,"event":"ADAPTER FILL","detail":{"raw":{"kind":"FILL","fillId":"fill-1","orderId":"ord-1","side":"BUY","qty":3,"priceCents":79,"feeCents":3,"executedAtMs":1700000000100,"receivedAtMs":1700000000100}}}
+{"atMs":1700000000100,"event":"ADAPTER ORDER_OUTCOME","detail":{"raw":{"kind":"ORDER_OUTCOME","orderId":"ord-1","status":"TERMINAL","outcome":"PARTIAL","receivedAtMs":1700000000100}}}
+{"atMs":1700000000200,"event":"BOOK KC-MAIN","detail":{"raw":{"kind":"BOOK","id":"demo-b2","ticker":"KC-MAIN","seq":2,"executedAtMs":1700000000200,"receivedAtMs":1700000000200,"yesBids":[{"priceCents":78,"qty":10}],"noBids":[{"priceCents":30,"qty":10}]}}}
+{"atMs":1700000000200,"event":"CMD SUBMIT_SELL KC-MAIN","detail":{"command":{"type":"SUBMIT_SELL","intentId":"intent-2","orderId":"ord-2","contractId":"KC-MAIN","side":"SELL","qty":3,"limitPriceCents":76,"mode":"LIVE","issuedAtMs":1700000000200}}}
+{"atMs":1700000000200,"event":"ADAPTER FILL","detail":{"raw":{"kind":"FILL","fillId":"fill-2","orderId":"ord-2","side":"SELL","qty":3,"priceCents":76,"feeCents":3,"executedAtMs":1700000000200,"receivedAtMs":1700000000200}}}
+{"atMs":1700000000200,"event":"ADAPTER ORDER_OUTCOME","detail":{"raw":{"kind":"ORDER_OUTCOME","orderId":"ord-2","status":"TERMINAL","outcome":"FILLED","receivedAtMs":1700000000200}}}
+{"atMs":1700000005000,"event":"MARK L=228","detail":{"raw":{"kind":"MARK","liquidationValueCents":228,"receivedAtMs":1700000005000}}}
+{"atMs":17000000010000,"event":"BOOK KC-MAIN","detail":{"raw":{"kind":"BOOK","id":"demo-b3","ticker":"KC-MAIN","seq":3,"executedAtMs":17000000010000,"receivedAtMs":17000000010000,"yesBids":[{"priceCents":70,"qty":10}],"noBids":[{"priceCents":30,"qty":10}]}}}
+{"atMs":17000000010001,"event":"MARK L=0","detail":{"raw":{"kind":"MARK","liquidationValueCents":0,"receivedAtMs":17000000010001}}}
+{"atMs":17000000010002,"event":"OP PAUSE","detail":{"raw":{"kind":"OPERATOR_ACTION","action":"PAUSE","receivedAtMs":17000000010002}}}
